@@ -1,0 +1,29 @@
+# Credenciales y secretos
+client_secret_personal.json
+service_account.json
+*.json
+
+# Tokens de OAuth por canal
+tokens/
+*.pickle
+
+# Datos generados
+metrics_output.xlsx
+*.xlsx
+
+# Variables de entorno
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.DS_Store
